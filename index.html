@@ -1,0 +1,1382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<meta name="description" content="PHOTOKADAI Photography — Professional wedding, portrait, event & commercial photography in kayathar, Tamil Nadu. Book your session today.">
+<meta name="keywords" content="photographer kayathar, wedding photography, portrait photography, event photography, commercial photography, Tamil Nadu photographer">
+<meta name="author" content="PHOTOKADAI Photography">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PHOTOKADAI | Weddings, Portraits & Events">
+<meta property="og:description" content="Capturing life's most beautiful moments with warmth and artistry. Based in Kayathar, available India-wide.">
+<meta property="og:url" content="https://luminaphotography.com">
+<meta property="og:image" content="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PHOTOKADAI Photography">
+<meta name="twitter:description" content="Professional photography — weddings, portraits, events, commercial.">
+<link rel="canonical" href="https://luminaphotography.com">
+<title>PHOTOKADAI | Wedding, Portrait & Event Photographer Kayathar</title>
+<link rel="icon" href="PHOTOKADAI.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+/* ── RESET & BASE ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { background: #fdf8f0; color: #2c2416; font-family: 'Inter', sans-serif; font-size: 16px; line-height: 1.6; overflow-x: hidden; }
+img { display: block; width: 100%; height: auto; }
+a { text-decoration: none; color: inherit; }
+button { font-family: 'Inter', sans-serif; cursor: pointer; }
+ul { list-style: none; }
+
+/* ── TOKENS ── */
+:root {
+  --cream: #fdf8f0;
+  --beige: #f5ead8;
+  --beige2: #ede0c8;
+  --beige3: #ddd0b8;
+  --yellow: #e8b84b;
+  --yellow-dk: #c8960a;
+  --white: #ffffff;
+  --ink: #2c2416;
+  --ink2: #4a3c28;
+  --ink3: #7a6a54;
+  --ink4: #a89880;
+  --green: #25d366;
+  --r: 8px;
+  --r2: 40px;
+  --sh: 0 4px 24px rgba(44,36,22,0.1);
+  --sh2: 0 8px 40px rgba(44,36,22,0.15);
+}
+
+/* ── TYPOGRAPHY ── */
+.disp { font-family: 'Playfair Display', serif; }
+h1,h2,h3 { font-family: 'Playfair Display', serif; line-height: 1.2; color: var(--ink); }
+
+/* ── LAYOUT HELPERS ── */
+.container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.section { padding: 64px 0; }
+.section-sm { padding: 48px 0; }
+.sec-tag { display: inline-block; font-size: 11px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: var(--yellow-dk); margin-bottom: 10px; }
+.sec-title { font-size: clamp(28px, 5vw, 48px); font-weight: 700; color: var(--ink); margin-bottom: 16px; }
+.sec-title em { font-style: italic; color: var(--yellow-dk); }
+.sec-line { width: 48px; height: 3px; background: var(--yellow); border-radius: 2px; }
+.text-center { text-align: center; }
+.text-center .sec-line { margin: 12px auto 0; }
+
+/* ── BUTTONS ── */
+.btn { display: inline-flex; align-items: center; gap: 8px; font-family: 'Inter', sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 0.5px; padding: 14px 28px; border-radius: var(--r2); border: none; transition: all 0.25s; white-space: nowrap; }
+.btn-primary { background: var(--yellow); color: var(--ink); box-shadow: 0 4px 16px rgba(232,184,75,0.35); }
+.btn-primary:hover { background: var(--yellow-dk); color: #fff; transform: translateY(-2px); box-shadow: 0 6px 24px rgba(200,150,10,0.4); }
+.btn-outline { background: transparent; color: var(--ink2); border: 2px solid var(--beige3); }
+.btn-outline:hover { border-color: var(--yellow); color: var(--yellow-dk); background: rgba(232,184,75,0.06); }
+.btn-dark { background: var(--ink); color: #fff; }
+.btn-dark:hover { background: var(--ink2); transform: translateY(-2px); }
+.btn-ghost { background: transparent; color: var(--ink); border: 2px solid var(--ink); }
+.btn-ghost:hover { background: rgba(44,36,22,0.06); }
+.btn-sm { padding: 10px 20px; font-size: 13px; }
+
+/* ════════════════════════════
+   FLOATING WHATSAPP
+════════════════════════════ */
+.wa-fab {
+  position: fixed; bottom: 24px; right: 20px; z-index: 9000;
+  width: 56px; height: 56px; border-radius: 50%;
+  background: var(--green); color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 20px rgba(37,211,102,0.5);
+  animation: waPop 2.5s ease-in-out infinite;
+  border: none; transition: transform 0.25s;
+}
+.wa-fab:hover { transform: scale(1.1); animation: none; }
+.wa-fab svg { width: 28px; height: 28px; fill: #fff; flex-shrink: 0; }
+.wa-label {
+  position: absolute; right: 64px; background: var(--ink);
+  color: #fff; font-size: 12px; font-weight: 500; padding: 6px 12px;
+  border-radius: 20px; white-space: nowrap; opacity: 0;
+  pointer-events: none; transition: opacity 0.25s; top: 50%; transform: translateY(-50%);
+}
+.wa-fab:hover .wa-label { opacity: 1; }
+@keyframes waPop {
+  0%,100% { box-shadow: 0 4px 20px rgba(37,211,102,0.5); }
+  50%      { box-shadow: 0 4px 32px rgba(37,211,102,0.75), 0 0 0 12px rgba(37,211,102,0.12); }
+}
+
+/* ════════════════════════════
+   NAVBAR
+════════════════════════════ */
+.navbar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 8000;
+  height: 64px; background: rgba(253,248,240,0.96);
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--beige2);
+  transition: box-shadow 0.3s;
+}
+.navbar.shadow { box-shadow: var(--sh); }
+.nav-inner {
+  height: 64px; display: flex; align-items: center;
+  justify-content: space-between; padding: 0 20px; max-width: 1200px;
+  margin: 0 auto;
+}
+.nav-logo { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+.nav-logo-icon { width: 95px; height: 62px; background: var(--cream); border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+.nav-logo-icon svg { width: 18px; height: 18px; stroke: var(--ink); fill: none; stroke-width: 2; }
+.nav-logo-text { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 700; color: var(--ink); letter-spacing: 2px; }
+.nav-logo-text span { color: var(--yellow-dk); }
+.nav-menu { display: flex; align-items: center; gap: 32px; }
+.nav-menu a { font-size: 13px; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; color: var(--ink2); transition: color 0.2s; }
+.nav-menu a:hover { color: var(--yellow-dk); }
+.nav-cta { background: var(--yellow); color: var(--ink) !important; padding: 8px 20px; border-radius: 30px; font-weight: 600 !important; }
+.nav-cta:hover { background: var(--yellow-dk) !important; color: #fff !important; }
+/* Hamburger */
+.hamburger { display: none; flex-direction: column; gap: 5px; background: none; border: none; padding: 6px; }
+.hamburger span { display: block; width: 22px; height: 2px; background: var(--ink); border-radius: 2px; transition: all 0.3s; }
+.hamburger.is-open span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+.hamburger.is-open span:nth-child(2) { opacity: 0; width: 0; }
+.hamburger.is-open span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+/* Mobile drawer */
+.mobile-drawer {
+  display: none; position: fixed; top: 64px; left: 0; right: 0;
+  background: var(--white); border-bottom: 3px solid var(--yellow);
+  box-shadow: var(--sh2); z-index: 7999;
+  padding: 24px 20px 32px; flex-direction: column; gap: 0;
+}
+.mobile-drawer.is-open { display: flex; }
+.mobile-drawer a {
+  font-size: 15px; font-weight: 500; color: var(--ink2);
+  padding: 14px 0; border-bottom: 1px solid var(--beige);
+  display: block; transition: color 0.2s;
+}
+.mobile-drawer a:hover { color: var(--yellow-dk); }
+.mobile-drawer a:last-child { border-bottom: none; }
+.mobile-drawer .m-book {
+  margin-top: 20px; background: var(--yellow); color: var(--ink);
+  text-align: center; padding: 16px; border-radius: 30px; font-weight: 600;
+  font-size: 15px; border: none; letter-spacing: 0.5px;
+}
+.mobile-drawer .m-wa {
+  margin-top: 12px; background: var(--green); color: #fff;
+  text-align: center; padding: 16px; border-radius: 30px; font-weight: 600;
+  font-size: 15px; display: flex; align-items: center; justify-content: center; gap: 8px;
+}
+.mobile-drawer .m-wa svg { width: 20px; height: 20px; fill: #fff; flex-shrink: 0; }
+
+/* ════════════════════════════
+   HERO
+════════════════════════════ */
+.hero { padding-top: 64px; background: var(--cream); min-height: 100svh; display: flex; align-items: center; }
+.hero-inner { padding: 48px 20px; max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.hero-badge { display: inline-flex; align-items: center; gap: 8px; background: var(--beige); border: 1px solid var(--beige3); color: var(--ink2); font-size: 11px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; padding: 8px 16px; border-radius: 30px; margin-bottom: 24px; }
+.hero-badge::before { content: ''; width: 8px; height: 8px; background: var(--yellow); border-radius: 50%; flex-shrink: 0; }
+.hero-h1 { font-size: clamp(36px, 5.5vw, 68px); font-weight: 700; line-height: 1.1; color: var(--ink); margin-bottom: 20px; }
+.hero-h1 em { font-style: italic; color: var(--yellow-dk); }
+.hero-p { font-size: 17px; color: var(--ink3); line-height: 1.75; max-width: 480px; margin-bottom: 32px; font-weight: 300; }
+.hero-btns { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 40px; }
+.hero-stats { display: flex; gap: 32px; }
+.hs-item { }
+.hs-num { font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 700; color: var(--ink); line-height: 1; }
+.hs-lbl { font-size: 11px; font-weight: 500; letter-spacing: 1.5px; text-transform: uppercase; color: var(--ink4); margin-top: 4px; }
+.hs-div { width: 1px; background: var(--beige3); align-self: stretch; }
+/* Hero image grid */
+.hero-imgs { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 220px 220px; gap: 10px; }
+.hi { border-radius: var(--r); overflow: hidden; }
+.hi img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
+.hi:hover img { transform: scale(1.05); }
+.hi-tall { grid-row: 1 / 3; }
+.hi-chip {
+  position: absolute; bottom: 16px; left: -16px;
+  background: var(--white); border-radius: var(--r); padding: 12px 16px;
+  box-shadow: var(--sh2); display: flex; align-items: center; gap: 10px;
+  animation: chipFloat 3s ease-in-out infinite;
+}
+@keyframes chipFloat { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-6px)} }
+.hero-imgs-wrap { position: relative; }
+.chip-icon { width: 36px; height: 36px; background: var(--beige); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 18px; }
+.chip-text strong { display: block; font-size: 13px; font-weight: 600; color: var(--ink); }
+.chip-text span { font-size: 11px; color: var(--ink4); }
+
+/* ════════════════════════════
+   GALLERY
+════════════════════════════ */
+#gallery { background: var(--white); }
+.filters { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-bottom: 32px; }
+.fbtn { padding: 9px 22px; border-radius: 30px; border: 1.5px solid var(--beige3); background: transparent; color: var(--ink3); font-size: 13px; font-weight: 500; letter-spacing: 0.5px; transition: all 0.2s; }
+.fbtn:hover,.fbtn.on { background: var(--yellow); border-color: var(--yellow); color: var(--ink); font-weight: 600; }
+.masonry { columns: 4; column-gap: 10px; }
+.g-item { break-inside: avoid; margin-bottom: 10px; border-radius: var(--r); overflow: hidden; position: relative; cursor: pointer; }
+.g-item img { display: block; width: 100%; transition: transform 0.5s; }
+.g-item:hover img { transform: scale(1.06); }
+.g-ov { position: absolute; inset: 0; background: linear-gradient(to top, rgba(44,36,22,0.65) 0%, transparent 55%); opacity: 0; transition: opacity 0.3s; display: flex; align-items: flex-end; padding: 14px; }
+.g-item:hover .g-ov { opacity: 1; }
+.g-ov h4 { font-size: 13px; font-weight: 500; color: #fff; }
+.g-ov span { font-size: 11px; color: rgba(255,255,255,0.75); letter-spacing: 1px; text-transform: uppercase; }
+.load-wrap { text-align: center; margin-top: 32px; }
+
+/* ════════════════════════════
+   SERVICES
+════════════════════════════ */
+#services { background: var(--cream); }
+
+.svc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.svc-card {
+  background: var(--white);
+  border: 1.5px solid var(--beige2);
+  border-radius: var(--r);
+  padding: 18px;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.svc-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: var(--yellow);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s;
+}
+
+.svc-card:hover {
+  border-color: var(--beige3);
+  box-shadow: var(--sh2);
+  transform: translateY(-4px);
+}
+
+.svc-card:hover::before {
+  transform: scaleX(1);
+}
+
+/* 🔥 IMAGE STYLE */
+.svc-icon {
+  width: 100%;
+  height: 180px;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.svc-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+/* Hover zoom effect */
+.svc-card:hover img {
+  transform: scale(1.05);
+}
+
+.svc-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+
+.svc-card p {
+  font-size: 14px;
+  color: var(--ink3);
+  line-height: 1.7;
+}
+
+.svc-price {
+  margin-top: 16px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--yellow-dk);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.svc-price::before {
+  content: '';
+  width: 18px;
+  height: 2px;
+  background: var(--yellow);
+  border-radius: 1px;
+}
+
+/* CTA */
+.svc-cta {
+  text-align: center;
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.svc-cta p {
+  font-size: 15px;
+  color: var(--ink3);
+}
+
+
+@media (max-width: 576px) {
+  .svc-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .svc-icon {
+    height: 200px;
+  }
+}
+
+/* ════════════════════════════
+   CTA BANNER
+════════════════════════════ */
+.cta-band { background: var(--yellow); padding: 56px 20px; }
+.cta-band-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+.cta-band-text h2 { font-size: clamp(24px, 4vw, 40px); font-weight: 700; color: var(--ink); }
+.cta-band-text p { font-size: 15px; color: rgba(44,36,22,0.65); margin-top: 6px; }
+.cta-band-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+
+/* ════════════════════════════
+   ABOUT
+════════════════════════════ */
+#about { background: var(--beige); }
+.about-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.about-imgs-wrap { position: relative; padding-bottom: 40px; padding-right: 40px; }
+.about-main { border-radius: var(--r); overflow: hidden; aspect-ratio: 3/4; }
+.about-main img { width: 100%; height: 100%; object-fit: cover; }
+.about-mini { position: absolute; bottom: 0; right: 0; width: 45%; aspect-ratio: 1; border-radius: var(--r); overflow: hidden; border: 5px solid var(--cream); box-shadow: var(--sh2); }
+.about-mini img { width: 100%; height: 100%; object-fit: cover; }
+.about-award-badge { position: absolute; top: 20px; left: -20px; background: var(--yellow); border-radius: var(--r); padding: 16px 18px; text-align: center; box-shadow: 0 4px 16px rgba(232,184,75,0.5); }
+.about-award-badge strong { display: block; font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 700; color: var(--ink); line-height: 1; }
+.about-award-badge span { font-size: 10px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--ink2); }
+.about-text .sec-title { margin-bottom: 8px; }
+.about-text .sec-line { margin-bottom: 24px; }
+.about-text p { font-size: 15px; color: var(--ink3); line-height: 1.8; margin-bottom: 14px; }
+.about-feats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 24px 0 28px; }
+.feat { display: flex; align-items: flex-start; gap: 8px; }
+.feat-dot { width: 6px; height: 6px; background: var(--yellow); border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
+.feat span { font-size: 14px; font-weight: 500; color: var(--ink2); }
+
+/* ════════════════════════════
+   TESTIMONIALS
+════════════════════════════ */
+#testimonials { background: var(--white); }
+.test-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.test-card { background: var(--cream); border: 1.5px solid var(--beige2); border-radius: var(--r); padding: 28px; transition: all 0.25s; }
+.test-card:hover { box-shadow: var(--sh2); transform: translateY(-3px); }
+.test-stars { color: var(--yellow); font-size: 14px; letter-spacing: 4px; margin-bottom: 14px; }
+.test-quote { font-family: 'Playfair Display', serif; font-size: 17px; font-style: italic; color: var(--ink2); line-height: 1.7; margin-bottom: 20px; }
+.test-author { display: flex; align-items: center; gap: 12px; }
+.test-av { width: 42px; height: 42px; border-radius: 50%; background: var(--yellow); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; color: var(--ink); flex-shrink: 0; }
+.test-name { font-size: 14px; font-weight: 600; color: var(--ink); }
+.test-role { font-size: 12px; color: var(--ink4); margin-top: 2px; }
+
+/* ════════════════════════════
+   CONTACT
+════════════════════════════ */
+#contact { background: var(--beige); }
+.contact-inner { display: grid; grid-template-columns: 1fr 1.6fr; gap: 60px; align-items: start; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.contact-info h3 { font-size: 28px; font-weight: 700; color: var(--ink); margin-bottom: 12px; }
+.contact-info > p { font-size: 15px; color: var(--ink3); line-height: 1.8; margin-bottom: 28px; }
+.ci-row { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 20px; }
+.ci-icon { width: 44px; height: 44px; background: var(--white); border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: var(--sh); }
+.ci-icon svg { width: 18px; height: 18px; stroke: var(--yellow-dk); fill: none; stroke-width: 1.8; }
+.ci-lbl { font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--ink4); margin-bottom: 2px; }
+.ci-val { font-size: 14px; font-weight: 500; color: var(--ink2); }
+.wa-btn-cta { display: inline-flex; align-items: center; gap: 10px; background: var(--green); color: #fff; padding: 14px 26px; border-radius: 30px; font-size: 15px; font-weight: 600; margin-top: 24px; transition: all 0.25s; box-shadow: 0 4px 16px rgba(37,211,102,0.3); border: none; }
+.wa-btn-cta:hover { background: #1fb857; transform: translateY(-2px); }
+.wa-btn-cta svg { width: 20px; height: 20px; fill: #fff; flex-shrink: 0; }
+/* Form */
+.cform { background: var(--white); border-radius: var(--r); padding: 32px; box-shadow: var(--sh); }
+.cf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.cf-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+.cf-group label { font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--ink3); }
+.cf-group input, .cf-group select, .cf-group textarea {
+  background: var(--cream); border: 1.5px solid var(--beige2); color: var(--ink);
+  padding: 12px 16px; font-family: 'Inter', sans-serif; font-size: 14px;
+  border-radius: 8px; outline: none; width: 100%;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  -webkit-appearance: none; appearance: none;
+}
+.cf-group input:focus, .cf-group select:focus, .cf-group textarea:focus { border-color: var(--yellow); box-shadow: 0 0 0 3px rgba(232,184,75,0.18); }
+.cf-group textarea { min-height: 110px; resize: vertical; }
+.cf-group select option { background: #fff; }
+.cf-submit { width: 100%; padding: 16px; background: var(--yellow); color: var(--ink); font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 600; border: none; border-radius: 30px; cursor: pointer; transition: all 0.25s; box-shadow: 0 4px 16px rgba(232,184,75,0.35); letter-spacing: 0.5px; }
+.cf-submit:hover { background: var(--yellow-dk); color: #fff; transform: translateY(-2px); }
+.cf-ok { display: none; background: rgba(37,211,102,0.1); border: 1.5px solid rgba(37,211,102,0.35); color: #1a8a3a; padding: 12px 16px; border-radius: 8px; font-size: 14px; font-weight: 500; margin-top: 12px; }
+.cf-ok.show { display: block; }
+
+/* ════════════════════════════
+   INVOICE SECTION
+════════════════════════════ */
+#invoice-sec { background: var(--cream); }
+.inv-teaser { background: var(--white); border: 1.5px solid var(--beige2); border-radius: 16px; padding: 48px 32px; text-align: center; max-width: 700px; margin: 0 auto; box-shadow: var(--sh); }
+.inv-teaser .icon { font-size: 48px; margin-bottom: 16px; }
+.inv-teaser h2 { font-size: 32px; font-weight: 700; color: var(--ink); margin-bottom: 10px; }
+.inv-teaser p { font-size: 15px; color: var(--ink3); line-height: 1.7; margin-bottom: 28px; }
+
+/* ════════════════════════════
+   INVOICE MODAL
+════════════════════════════ */
+.modal-bg { display: none; position: fixed; inset: 0; background: rgba(44,36,22,0.6); z-index: 9999; overflow-y: auto; padding: 16px; }
+.modal-bg.open { display: block; }
+.modal-card { background: var(--white); max-width: 780px; margin: 0 auto; border-radius: 16px; overflow: hidden; box-shadow: 0 24px 64px rgba(44,36,22,0.3); }
+.modal-hd { background: var(--cream); border-bottom: 1.5px solid var(--beige2); padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; }
+.modal-hd h3 { font-size: 20px; font-weight: 700; color: var(--ink); }
+.modal-x { width: 36px; height: 36px; border: 1.5px solid var(--beige3); background: var(--white); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 16px; color: var(--ink3); cursor: pointer; transition: all 0.2s; flex-shrink: 0; }
+.modal-x:hover { border-color: var(--yellow); color: var(--yellow-dk); }
+.modal-body { padding: 24px; }
+.inv-sec-hd { font-size: 11px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: var(--yellow-dk); border-bottom: 2px solid var(--beige2); padding-bottom: 7px; margin: 24px 0 14px; }
+.inv-sec-hd:first-child { margin-top: 0; }
+.inv-row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+.ig { display: flex; flex-direction: column; gap: 4px; }
+.ig label { font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--ink4); }
+.ig input, .ig textarea, .ig select {
+  background: var(--cream); border: 1.5px solid var(--beige2); color: var(--ink);
+  padding: 10px 13px; font-family: 'Inter', sans-serif; font-size: 14px;
+  border-radius: 8px; outline: none; transition: border-color 0.2s; width: 100%;
+  -webkit-appearance: none; appearance: none;
+}
+.ig input:focus, .ig textarea:focus, .ig select:focus { border-color: var(--yellow); }
+.items-hdr { display: grid; grid-template-columns: 3fr 1fr 1.2fr 1.2fr 36px; gap: 8px; font-size: 10px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--ink4); padding-bottom: 8px; border-bottom: 1px solid var(--beige2); margin-bottom: 8px; }
+.item-row { display: grid; grid-template-columns: 3fr 1fr 1.2fr 1.2fr 36px; gap: 8px; margin-bottom: 8px; align-items: center; }
+.item-row input { padding: 9px 11px; font-size: 13px; }
+.idel { width: 36px; height: 36px; border: 1.5px solid #f4b8b8; background: none; color: #c44; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 16px; cursor: pointer; flex-shrink: 0; transition: background 0.2s; }
+.idel:hover { background: #fff0f0; }
+.iadd { background: none; border: 1.5px dashed var(--yellow); color: var(--yellow-dk); padding: 9px 18px; border-radius: 8px; font-size: 13px; font-weight: 500; margin-top: 6px; transition: background 0.2s; }
+.iadd:hover { background: rgba(232,184,75,0.1); }
+.totals-box { background: var(--cream); border-radius: 10px; padding: 16px 20px; margin-top: 14px; }
+.t-row { display: flex; justify-content: space-between; padding: 5px 0; font-size: 14px; color: var(--ink3); border-bottom: 1px solid var(--beige2); }
+.t-row:last-child { border-bottom: none; }
+.t-grand { font-weight: 700; font-size: 16px; color: var(--ink); padding-top: 12px !important; margin-top: 4px; border-top: 2px solid var(--beige3) !important; }
+.modal-ft { padding: 16px 24px; border-top: 1.5px solid var(--beige2); background: var(--cream); display: flex; gap: 12px; flex-wrap: wrap; }
+.mbtn { padding: 12px 24px; border-radius: 30px; border: none; font-size: 14px; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+.mbtn-dk { background: var(--ink); color: #fff; }
+.mbtn-dk:hover { background: var(--ink2); }
+.mbtn-yl { background: var(--yellow); color: var(--ink); }
+.mbtn-yl:hover { background: var(--yellow-dk); color: #fff; }
+
+/* Invoice preview */
+.inv-prev { display: none; padding: 32px; border-top: 3px solid var(--yellow); }
+.inv-prev.show { display: block; }
+.ip-hd { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 28px; flex-wrap: wrap; gap: 16px; }
+.ip-logo { font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 700; color: var(--ink); }
+.ip-logo span { color: var(--yellow-dk); }
+.ip-title-block { text-align: right; }
+.ip-title-block h2 { font-size: 32px; font-weight: 700; letter-spacing: 3px; font-family: 'Inter', sans-serif; color: var(--ink); }
+.ip-title-block p { font-size: 13px; color: var(--ink4); margin-top: 4px; }
+.ip-parties { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; background: var(--cream); border-radius: 10px; padding: 20px; margin-bottom: 24px; }
+.ip-party h4 { font-size: 10px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: var(--yellow-dk); margin-bottom: 8px; }
+.ip-party p { font-size: 13px; color: var(--ink2); line-height: 1.7; }
+.ip-table { width: 100%; border-collapse: collapse; font-size: 13px; margin-bottom: 20px; }
+.ip-table th { background: var(--ink); color: #fff; padding: 10px 14px; text-align: left; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; font-weight: 500; }
+.ip-table td { padding: 10px 14px; border-bottom: 1px solid var(--beige); color: var(--ink2); }
+.ip-table tr:nth-child(even) td { background: var(--cream); }
+.ip-totals-wrap { margin-left: auto; width: 280px; }
+.ip-t { display: flex; justify-content: space-between; padding: 6px 0; font-size: 14px; color: var(--ink3); border-bottom: 1px solid var(--beige); }
+.ip-t-grand { font-weight: 700; font-size: 16px; color: var(--ink); border-bottom: none; border-top: 2px solid var(--ink); padding-top: 10px; }
+.ip-notes-box { background: var(--beige); border-left: 4px solid var(--yellow); border-radius: 8px; padding: 14px 16px; margin-top: 20px; font-size: 13px; color: var(--ink3); }
+.ip-footer { text-align: center; margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--beige); font-size: 12px; color: var(--ink4); }
+.ip-badge { display: inline-block; background: var(--yellow); color: var(--ink); font-size: 11px; font-weight: 700; letter-spacing: 2px; padding: 4px 14px; border-radius: 20px; text-transform: uppercase; margin-bottom: 8px; }
+
+/* ════════════════════════════
+   LIGHTBOX
+════════════════════════════ */
+.lb { display: none; position: fixed; inset: 0; background: rgba(15,10,5,0.95); z-index: 9998; align-items: center; justify-content: center; }
+.lb.open { display: flex; }
+.lb-close { position: absolute; top: 16px; right: 16px; width: 44px; height: 44px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); border-radius: 50%; color: #fff; font-size: 20px; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background 0.2s; }
+.lb-close:hover { background: rgba(255,255,255,0.2); }
+.lb-img { max-width: 92vw; max-height: 90vh; object-fit: contain; border-radius: 8px; display: block; }
+.lb-btn { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,0.12); border: none; color: #fff; width: 50px; height: 50px; border-radius: 50%; font-size: 22px; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background 0.2s; }
+.lb-btn:hover { background: rgba(255,255,255,0.22); }
+.lb-prev { left: 12px; }
+.lb-next { right: 12px; }
+
+/* ════════════════════════════
+   FOOTER
+════════════════════════════ */
+footer { background: #1e1a14; color: rgba(255,255,255,0.65); padding: 56px 20px 24px; }
+.footer-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 40px; }
+.fg-brand p { font-size: 14px; line-height: 1.75; margin-top: 14px; max-width: 240px; }
+.fg-col h4 { font-size: 11px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: var(--yellow); margin-bottom: 16px; }
+.fg-col li { margin-bottom: 10px; }
+.fg-col a { font-size: 14px; color: rgba(255,255,255,0.6); transition: color 0.2s; }
+.fg-col a:hover { color: var(--yellow); }
+.footer-btm { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 24px; flex-wrap: wrap; gap: 14px; }
+.footer-btm p { font-size: 13px; }
+.socials { display: flex; gap: 10px; }
+.soc { width: 36px; height: 36px; border: 1px solid rgba(255,255,255,0.15); border-radius: 8px; display: flex; align-items: center; justify-content: center; transition: all 0.2s; }
+.soc:hover { border-color: var(--yellow); background: rgba(232,184,75,0.12); }
+.soc svg { width: 15px; height: 15px; fill: rgba(255,255,255,0.6); transition: fill 0.2s; }
+.soc:hover svg { fill: var(--yellow); }
+.fn-logo { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.fn-logo-icon { width: 34px; height: 34px; background: var(--yellow); border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+.fn-logo-icon svg { width: 16px; height: 16px; stroke: var(--ink); fill: none; stroke-width: 2; }
+.fn-logo-text { font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700; color: #fff; letter-spacing: 2px; }
+.fn-logo-text span { color: var(--yellow); }
+
+/* ════════════════════════════
+   PRINT
+════════════════════════════ */
+@media print {
+  body > *:not(.modal-bg) { display: none !important; }
+  .modal-bg { display: block !important; position: static !important; background: none !important; padding: 0 !important; overflow: visible !important; }
+  .modal-card { box-shadow: none !important; max-width: 100% !important; }
+  .modal-hd, .modal-body, .modal-ft { display: none !important; }
+  .inv-prev { display: block !important; padding: 20px !important; }
+}
+
+/* ════════════════════════════
+   ★ MOBILE RESPONSIVE ★
+════════════════════════════ */
+
+/* Tablet: 1024px */
+@media (max-width: 1024px) {
+  .hero-inner { grid-template-columns: 1fr; gap: 32px; padding: 40px 20px; text-align: center; }
+  .hero-h1 { font-size: clamp(36px, 7vw, 52px); }
+  .hero-p { margin: 0 auto 32px; max-width: 100%; }
+  .hero-btns { justify-content: center; }
+  .hero-stats { justify-content: center; gap: 24px; }
+  .hero-imgs { grid-template-rows: 200px 200px; }
+  .hi-chip { left: 0; bottom: -12px; }
+
+  .svc-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .about-inner { grid-template-columns: 1fr; gap: 40px; padding: 0 20px; }
+  .about-imgs-wrap { max-width: 460px; margin: 0 auto; }
+  .test-grid { grid-template-columns: 1fr 1fr; }
+  .contact-inner { grid-template-columns: 1fr; gap: 40px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+
+  .inv-row2 { grid-template-columns: 1fr; }
+  .ip-parties { grid-template-columns: 1fr; }
+  .ip-totals-wrap { width: 100%; }
+  .ip-hd { flex-direction: column; }
+  .ip-title-block { text-align: left; }
+}
+
+/* Mobile: 768px */
+@media (max-width: 768px) {
+  /* Nav */
+  .nav-menu { display: none; }
+  .hamburger { display: flex; }
+  .nav-inner { padding: 0 16px; }
+
+  /* Hero */
+  .hero-inner { padding: 32px 16px; }
+  .hero-badge { font-size: 10px; padding: 7px 14px; }
+  .hero-h1 { font-size: clamp(30px, 8vw, 46px); }
+  .hero-p { font-size: 15px; }
+  .hero-btns { flex-direction: column; align-items: center; }
+  .hero-btns .btn { width: 100%; max-width: 320px; justify-content: center; }
+  .hero-stats { gap: 16px; }
+  .hs-num { font-size: 22px; }
+  .hero-imgs { grid-template-columns: 1fr 1fr; grid-template-rows: 160px 160px; }
+  .hi-tall { grid-row: 1; aspect-ratio: unset; }
+  .hi-chip { display: none; }
+
+  /* Gallery */
+  .masonry { columns: 2; column-gap: 8px; }
+  .g-item { margin-bottom: 8px; }
+
+  /* Services */
+  /* .svc-grid { grid-template-columns: 1fr; }
+  .svc-cta .btn { width: 100%; justify-content: center; } */
+
+  .svc-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .svc-icon {
+    height: 200px;
+  }
+
+  /* CTA band */
+  .cta-band { padding: 40px 16px; }
+  .cta-band-inner { flex-direction: column; text-align: center; }
+  .cta-band-btns { justify-content: center; }
+  .cta-band-btns .btn { flex: 1; min-width: 140px; justify-content: center; }
+
+  /* About */
+  .about-inner { padding: 0 16px; }
+  .about-feats { grid-template-columns: 1fr; }
+  .about-text .btn { width: 100%; justify-content: center; }
+
+  /* Testimonials */
+  .test-grid { grid-template-columns: 1fr; }
+
+  /* Contact */
+  .contact-inner { padding: 0 16px; gap: 32px; }
+  .cf-row { grid-template-columns: 1fr; gap: 0; }
+  .cform { padding: 20px 16px; }
+  .wa-btn-cta { width: 100%; justify-content: center; }
+
+  /* Invoice */
+  .inv-teaser { padding: 32px 20px; }
+  .inv-teaser .btn { width: 100%; justify-content: center; }
+  .modal-body { padding: 16px; }
+  .modal-ft { padding: 14px 16px; }
+  .items-hdr { display: none; }
+  .item-row { grid-template-columns: 1fr 1fr; gap: 6px; }
+  .item-row input:first-child { grid-column: 1 / -1; }
+  .item-row .idel { grid-column: 2; justify-self: end; }
+  .inv-row2 { grid-template-columns: 1fr; gap: 10px; margin-bottom: 10px; }
+  .mbtn { flex: 1; text-align: center; justify-content: center; }
+  .ip-table th:nth-child(3), .ip-table td:nth-child(3) { display: none; }
+
+  /* Footer */
+  .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+  .fg-brand p { max-width: 100%; }
+  .footer-btm { flex-direction: column; align-items: flex-start; }
+
+  /* Floating WA */
+  .wa-fab { bottom: 16px; right: 16px; width: 52px; height: 52px; }
+  .wa-fab svg { width: 26px; height: 26px; }
+  .wa-label { display: none; }
+
+  /* Section */
+  .section { padding: 48px 0; }
+  .container { padding: 0 16px; }
+}
+
+/* Small mobile: 480px */
+@media (max-width: 480px) {
+  .hero-inner { padding: 28px 14px; }
+  .hero-h1 { font-size: clamp(28px, 9vw, 40px); }
+  .hero-imgs { grid-template-columns: 1fr 1fr; grid-template-rows: 130px 130px; gap: 7px; }
+  .hero-stats { flex-wrap: wrap; justify-content: center; gap: 12px; }
+  .hs-div { display: none; }
+
+  .masonry { columns: 2; column-gap: 7px; }
+  .filters { gap: 6px; }
+  .fbtn { padding: 8px 14px; font-size: 12px; }
+
+  .inv-teaser { padding: 24px 14px; }
+  .modal-body { padding: 12px; }
+  .modal-card { border-radius: 12px; }
+
+  .cta-band-btns { flex-direction: column; }
+  .cta-band-btns .btn { width: 100%; justify-content: center; }
+
+  .footer-grid { gap: 20px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ══ FLOATING WHATSAPP ══ -->
+<a class="wa-fab" href="https://wa.me/919539647108?text=Hi%20LUMINA!%20I%27d%20like%20to%20book%20a%20session." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+  <span class="wa-label">Chat with us</span>
+</a>
+
+<!-- ══ NAVBAR ══ -->
+<header>
+  <nav class="navbar" id="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo" aria-label="PHOTOKADAI Home">
+        <div class="nav-logo-icon">
+          <img src="PHOTOKADAI.png"/>
+        </div>
+        <span class="nav-logo-text">PHO<span>TO</span>KADAI</span>
+      </a>
+      <ul class="nav-menu" role="list">
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#" class="nav-cta" onclick="openInv(event)">Invoice</a></li>
+      </ul>
+      <button class="hamburger" id="ham" onclick="toggleMenu()" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <nav class="mobile-drawer" id="drawer" aria-label="Mobile navigation">
+    <a href="#gallery" onclick="closeMenu()">Gallery</a>
+    <a href="#services" onclick="closeMenu()">Services</a>
+    <a href="#about" onclick="closeMenu()">About</a>
+    <a href="#testimonials" onclick="closeMenu()">Reviews</a>
+    <a href="#contact" onclick="closeMenu()">Contact</a>
+    <a href="#" class="m-book" onclick="openInv(event);closeMenu()">Generate Invoice</a>
+    <a href="https://wa.me/919539647108" target="_blank" rel="noopener" class="m-wa">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+      WhatsApp Us
+    </a>
+  </nav>
+</header>
+
+<!-- ══ HERO ══ -->
+<main>
+<section class="hero" id="home" aria-label="Hero">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge">Available for Bookings</div>
+      <h1 class="hero-h1">Where Light<br>Meets <em>Memory</em></h1>
+      <p class="hero-p">Professional photography that transforms fleeting moments into timeless treasures — portraits, weddings, events and beyond.</p>
+      <div class="hero-btns">
+        <a href="#gallery" class="btn btn-primary">View Portfolio →</a>
+        <a href="#contact" class="btn btn-outline">Book a Session</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hs-item"><div class="hs-num">500+</div><div class="hs-lbl">Sessions</div></div>
+        <div class="hs-div"></div>
+        <div class="hs-item"><div class="hs-num">10+</div><div class="hs-lbl">Years</div></div>
+        <div class="hs-div"></div>
+        <div class="hs-item"><div class="hs-num">98%</div><div class="hs-lbl">Happy Clients</div></div>
+      </div>
+    </div>
+    <div class="hero-imgs-wrap">
+      <div class="hero-imgs">
+        <div class="hi hi-tall">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=500&auto=format&fit=crop&q=80" alt="Wedding photography by LUMINA" loading="eager" fetchpriority="high">
+        </div>
+        <div class="hi">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&auto=format&fit=crop&q=80" alt="Portrait photography session" loading="eager">
+        </div>
+        <div class="hi">
+          <img src="https://images.unsplash.com/photo-1493863641943-9b68992a8d07?w=400&auto=format&fit=crop&q=80" alt="Nature photography" loading="lazy">
+        </div>
+      </div>
+      <div class="hi-chip">
+        <div class="chip-icon">📸</div>
+        <div class="chip-text"><strong>50+ Galleries</strong><span>Ready to explore</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ GALLERY ══ -->
+<section class="section" id="gallery" aria-label="Photo gallery">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:40px">
+      <div class="sec-tag">Portfolio</div>
+      <h2 class="sec-title">Our <em>Gallery</em></h2>
+      <div class="sec-line"></div>
+    </div>
+    <div class="filters" role="group" aria-label="Gallery filters">
+      <button class="fbtn on" onclick="filterG('all',this)">All</button>
+      <button class="fbtn" onclick="filterG('portrait',this)">Portraits</button>
+      <button class="fbtn" onclick="filterG('wedding',this)">Weddings</button>
+      <button class="fbtn" onclick="filterG('event',this)">Events</button>
+      <button class="fbtn" onclick="filterG('nature',this)">Nature</button>
+      <button class="fbtn" onclick="filterG('commercial',this)">Commercial</button>
+    </div>
+    <div class="masonry" id="galGrid"></div>
+    <div class="load-wrap">
+      <button class="btn btn-outline" id="loadBtn" onclick="loadMore()">Load More Photos</button>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SERVICES ══ -->
+<section class="section" id="services" style="background:var(--cream)" aria-label="Photography services">
+  <div class="container">
+    
+    <div class="text-center" style="margin-bottom:40px">
+      <div class="sec-tag">What We Offer</div>
+      <h2 class="sec-title">Our <em>Services</em></h2>
+      <div class="sec-line"></div>
+    </div>
+
+    <div class="svc-grid">
+
+      <article class="svc-card">
+        <div class="svc-icon">
+          <img src="images/portrait.jpg" alt="Portrait folio">
+        </div>
+        <h3>Portrait folio</h3>
+        <p>Individual, couple and family portraits in our studio or on location — professionally lit and expertly directed.</p>
+        <div class="svc-price">Starting ₹3,500</div>
+      </article>
+
+      <article class="svc-card">
+        <div class="svc-icon">
+          <img src="images/wedding.jpg" alt="Wedding Photography">
+        </div>
+        <h3>Wedding Photography</h3>
+        <p>Full-day wedding coverage — from getting ready to the final dance — with a beautifully curated album delivered.</p>
+        <div class="svc-price">Starting ₹25,000</div>
+      </article>
+
+      <article class="svc-card">
+        <div class="svc-icon">
+          <img src="images/newborn.jpg" alt="New Born Babyshoot">
+        </div>
+        <h3>New Born Babyshoot</h3>
+        <p>Beautiful and safe newborn photography capturing your baby’s first memories.</p>
+        <div class="svc-price">Starting ₹8,000</div>
+      </article>
+
+      <article class="svc-card">
+        <div class="svc-icon">
+          <img src="images/bride.jpg" alt="Bride to Be">
+        </div>
+        <h3>Bride to Be</h3>
+        <p>Capture your bridal glow with elegant and cinematic photoshoots.</p>
+        <div class="svc-price">Starting ₹5,000</div>
+      </article>
+
+      <article class="svc-card">
+        <div class="svc-icon">
+          <img src="images/babyshower.jpg" alt="Baby Shower">
+        </div>
+        <h3>Baby Shower</h3>
+        <p>Memorable baby shower moments captured with warmth and creativity.</p>
+        <div class="svc-price">Starting ₹10,000</div>
+      </article>
+
+      <article class="svc-card">
+        <div class="svc-icon">
+          <img src="images/outdoor.jpg" alt="Cinematic Outdoors">
+        </div>
+        <h3>Cinematic Outdoors</h3>
+        <p>Stunning outdoor shoots with cinematic color grading and storytelling.</p>
+        <div class="svc-price">From ₹500 / photo</div>
+      </article>
+
+      <article class="svc-card">
+        <div class="svc-icon">
+          <img src="images/theme.jpg" alt="Theme Flex Photography">
+        </div>
+        <h3>Theme Flex Photography</h3>
+        <p>Creative themed photoshoots customized to your vision and style.</p>
+        <div class="svc-price">From ₹500 / photo</div>
+      </article>
+
+    </div>
+
+    <div class="svc-cta">
+      <p>Not sure which package suits you?</p>
+      <a href="#contact" class="btn btn-primary">Get a Custom Quote →</a>
+    </div>
+
+  </div>
+</section>
+<!-- ══ CTA BAND ══ -->
+<div class="cta-band" aria-label="Call to action">
+  <div class="cta-band-inner">
+    <div class="cta-band-text">
+      <h2>Ready to Capture Your<br>Perfect Moment?</h2>
+      <p>Limited slots available — book early to secure your date.</p>
+    </div>
+    <div class="cta-band-btns">
+      <a href="#contact" class="btn btn-dark">Book Now</a>
+      <a href="https://wa.me/919539647108" target="_blank" rel="noopener" class="btn btn-ghost">WhatsApp Us</a>
+    </div>
+  </div>
+</div>
+
+<!-- ══ ABOUT ══ -->
+<section class="section" id="about" style="background:var(--beige)" aria-label="About LUMINA Photography">
+  <div class="about-inner">
+    <div class="about-imgs-wrap">
+      <div class="about-award-badge" aria-label="10+ years experience">
+        <strong>10+</strong><span>Years</span>
+      </div>
+      <div class="about-main">
+        <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=700&auto=format&fit=crop&q=80" alt="LUMINA photographer at work" loading="lazy">
+      </div>
+      <div class="about-mini">
+        <img src="https://images.unsplash.com/photo-1502767089025-6572583495b9?w=400&auto=format&fit=crop&q=80" alt="Photography detail shot" loading="lazy">
+      </div>
+    </div>
+    <div class="about-text">
+      <div class="sec-tag">Our Story</div>
+      <h2 class="sec-title">Turning Moments Into<br><em>Timeless Art</em></h2>
+      <div class="sec-line"></div>
+      <p>With over a decade of professional experience, PHOTOKADAI Photography has built a reputation for warmth, artistry and technical excellence. Based in Kayathar, we serve clients across South India and travel for special projects.</p>
+      <p>Our philosophy: every photograph should make you feel something. We combine meticulous attention to light with genuine human connection to every subject we photograph.</p>
+      <div class="about-feats">
+        <div class="feat"><div class="feat-dot"></div><span>Award-winning portfolio</span></div>
+        <div class="feat"><div class="feat-dot"></div><span>Same-day teasers</span></div>
+        <div class="feat"><div class="feat-dot"></div><span>Online gallery delivery</span></div>
+        <div class="feat"><div class="feat-dot"></div><span>Print-ready exports</span></div>
+        <div class="feat"><div class="feat-dot"></div><span>Destination bookings</span></div>
+        <div class="feat"><div class="feat-dot"></div><span>Custom packages</span></div>
+      </div>
+      <a href="#contact" class="btn btn-primary">Work With Us →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TESTIMONIALS ══ -->
+<section class="section" id="testimonials" aria-label="Client testimonials">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:40px">
+      <div class="sec-tag">Client Words</div>
+      <h2 class="sec-title">Stories They <em>Share</em></h2>
+      <div class="sec-line"></div>
+    </div>
+    <div class="test-grid">
+      <article class="test-card">
+        <div class="test-stars" aria-label="5 stars">★★★★★</div>
+        <p class="test-quote">"PHOTOKADAI captured our wedding beyond all expectations. Every frame was perfectly composed and the warmth they brought made the photos feel truly alive."</p>
+        <div class="test-author"><div class="test-av" aria-hidden="true">PK</div><div><div class="test-name">Priya &amp; Karthik</div><div class="test-role">Wedding — Kayathar, 2024</div></div></div>
+      </article>
+      <article class="test-card">
+        <div class="test-stars" aria-label="5 stars">★★★★★</div>
+        <p class="test-quote">"Absolutely professional. The corporate event coverage was delivered within 48 hours and every key moment was captured perfectly. We'll use PHOTOKADAI for all future events."</p>
+        <div class="test-author"><div class="test-av" aria-hidden="true">SR</div><div><div class="test-name">Suresh Rajan</div><div class="test-role">Director, TechCorp India</div></div></div>
+      </article>
+      <article class="test-card">
+        <div class="test-stars" aria-label="5 stars">★★★★★</div>
+        <p class="test-quote">"My product photos looked incredible — sales visibly improved after updating our website. PHOTOKADAI truly understands how to make products shine."</p>
+        <div class="test-author"><div class="test-av" aria-hidden="true">AM</div><div><div class="test-name">Anita Mehra</div><div class="test-role">Founder, Bloom Boutique</div></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CONTACT ══ -->
+<section class="section" id="contact" aria-label="Contact and booking form">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:40px">
+      <div class="sec-tag">Get In Touch</div>
+      <h2 class="sec-title">Book Your <em>Session</em></h2>
+      <div class="sec-line"></div>
+    </div>
+    <div class="contact-inner">
+      <div class="contact-info">
+        <h3>Let's create something beautiful together</h3>
+        <p>Fill in the form and we'll reply within 24 hours with availability and custom pricing for your needs.</p>
+        <div class="ci-row">
+          <div class="ci-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><div class="ci-lbl">Location</div><div class="ci-val">Kayathar, Tamil Nadu, India</div></div>
+        </div>
+        <div class="ci-row">
+          <div class="ci-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.19 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.1 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 9.06a16 16 0 0 0 5.7 5.7l1.24-1.25a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2z"/></svg></div>
+          <div><div class="ci-lbl">Phone</div><div class="ci-val">+91 9539647108</div></div>
+        </div>
+        <div class="ci-row">
+          <div class="ci-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+          <div><div class="ci-lbl">Email</div><div class="ci-val">PHOTOKADAI21@GMAIL.COM</div></div>
+        </div>
+        <a class="wa-btn-cta" href="https://wa.me/919539647108?text=Hi%20LUMINA!%20I%27d%20like%20to%20book%20a%20session." target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          Chat on WhatsApp
+        </a>
+      </div>
+      <div>
+        <form class="cform" onsubmit="submitForm(event)" novalidate>
+          <div class="cf-row">
+            <div class="cf-group"><label for="cf-fname">First Name</label><input type="text" id="cf-fname" placeholder="Arjun" required autocomplete="given-name"></div>
+            <div class="cf-group"><label for="cf-lname">Last Name</label><input type="text" id="cf-lname" placeholder="Sharma" required autocomplete="family-name"></div>
+          </div>
+          <div class="cf-row">
+            <div class="cf-group"><label for="cf-email">Email</label><input type="email" id="cf-email" placeholder="arjun@email.com" required autocomplete="email"></div>
+            <div class="cf-group"><label for="cf-phone">Phone</label><input type="tel" id="cf-phone" placeholder="+91 98765 43210" autocomplete="tel"></div>
+          </div>
+          <div class="cf-group"><label for="cf-svc">Service Needed</label>
+            <select id="cf-svc">
+              <option value="">Choose a service...</option>
+              <option>Portrait folio</option>
+              <option>Wedding Photography</option>
+              <option>New Born Babyshoot</option>
+              <option>Bride to Be</option>
+              <option>Baby Shower</option>
+              <option>Cinematic Outdoors</option>
+              <option>Theme Flex Photography</option>
+            </select>
+          </div>
+          <div class="cf-row">
+            <div class="cf-group"><label for="cf-date">Preferred Date</label><input type="date" id="cf-date"></div>
+            <div class="cf-group"><label for="cf-budget">Budget Range</label>
+              <select id="cf-budget">
+                <option>Under ₹5,000</option>
+                <option>₹5,000 – ₹15,000</option>
+                <option>₹15,000 – ₹30,000</option>
+                <option>₹30,000+</option>
+              </select>
+            </div>
+          </div>
+          <div class="cf-group"><label for="cf-msg">Message</label><textarea id="cf-msg" placeholder="Tell us about your vision, location, style preferences..."></textarea></div>
+          <button type="submit" class="cf-submit">Send Enquiry →</button>
+          <div class="cf-ok" id="cfOk" role="alert">✓ Thank you! We'll reply within 24 hours.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ INVOICE SECTION ══ -->
+<section class="section section-sm" id="invoice-sec" aria-label="Invoice generator">
+  <div class="container">
+    <div class="inv-teaser">
+      <div class="icon" aria-hidden="true">🧾</div>
+      <h2>Instant Invoice Generator</h2>
+      <p>Create professional photography invoices with GST, discounts and print-ready PDF export — free and instant.</p>
+      <button class="btn btn-primary" onclick="openInv(event)">Create Invoice Now →</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ══ INVOICE MODAL ══ -->
+<div class="modal-bg" id="invModal" role="dialog" aria-modal="true" aria-label="Invoice generator">
+  <div class="modal-card">
+    <div class="modal-hd">
+      <h3>📄 Invoice Generator</h3>
+      <button class="modal-x" onclick="closeInv()" aria-label="Close invoice">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="inv-sec-hd">Invoice Details</div>
+      <div class="inv-row2">
+        <div class="ig"><label>Invoice No.</label><input type="text" id="iNum" value="INV-001"></div>
+        <div class="ig"><label>Session / Project</label><input type="text" id="iProj" placeholder="Wedding Photography"></div>
+      </div>
+      <div class="inv-row2">
+        <div class="ig"><label>Invoice Date</label><input type="date" id="iDate"></div>
+        <div class="ig"><label>Due Date</label><input type="date" id="iDue"></div>
+      </div>
+      <div class="inv-sec-hd">From (Photographer)</div>
+      <div class="inv-row2">
+        <div class="ig"><label>Studio / Name</label><input type="text" id="fName" value="LUMINA Photography"></div>
+        <div class="ig"><label>Phone</label><input type="text" id="fPhone" value="+91 98765 43210"></div>
+      </div>
+      <div class="inv-row2">
+        <div class="ig"><label>Email</label><input type="text" id="fEmail" value="hello@luminaphotography.com"></div>
+        <div class="ig"><label>Address</label><input type="text" id="fAddr" placeholder="Chennai, Tamil Nadu"></div>
+      </div>
+      <div class="inv-sec-hd">Bill To (Client)</div>
+      <div class="inv-row2">
+        <div class="ig"><label>Client Name</label><input type="text" id="cName" placeholder="Arjun Sharma"></div>
+        <div class="ig"><label>Client Phone</label><input type="text" id="cPhone" placeholder="+91 99999 00000"></div>
+      </div>
+      <div class="inv-row2">
+        <div class="ig"><label>Client Email</label><input type="text" id="cEmail" placeholder="client@email.com"></div>
+        <div class="ig"><label>Client Address</label><input type="text" id="cAddr" placeholder="City, State"></div>
+      </div>
+      <div class="inv-sec-hd">Line Items</div>
+      <div class="items-hdr"><span>Description</span><span>Qty</span><span>Rate (₹)</span><span>Amount</span><span></span></div>
+      <div id="iItems"></div>
+      <button class="iadd" onclick="addItem()">+ Add Item</button>
+      <div class="inv-sec-hd">Tax &amp; Discounts</div>
+      <div class="inv-row2">
+        <div class="ig"><label>Discount (%)</label><input type="number" id="iDisc" value="0" min="0" max="100" oninput="calcTot()"></div>
+        <div class="ig"><label>GST (%)</label><input type="number" id="iGst" value="18" min="0" oninput="calcTot()"></div>
+      </div>
+      <div class="totals-box">
+        <div class="t-row"><span>Subtotal</span><span id="tSub">₹0</span></div>
+        <div class="t-row"><span>Discount</span><span id="tDisc">-₹0</span></div>
+        <div class="t-row"><span>GST</span><span id="tGst">₹0</span></div>
+        <div class="t-row t-grand"><span>TOTAL</span><span id="tTotal">₹0</span></div>
+      </div>
+      <div class="ig" style="margin-top:14px">
+        <label>Notes / Payment Terms</label>
+        <textarea id="iNotes" rows="2" placeholder="Payment due within 7 days. UPI: lumina@upi"></textarea>
+      </div>
+    </div>
+    <div class="modal-ft">
+      <button class="mbtn mbtn-dk" onclick="genPrev()">Preview Invoice</button>
+      <button class="mbtn mbtn-yl" onclick="printInv()">Print / Save PDF</button>
+    </div>
+    <!-- Preview -->
+    <div class="inv-prev" id="invPrev">
+      <div class="ip-hd">
+        <div class="ip-logo">LU<span>M</span>INA</div>
+        <div class="ip-title-block"><h2>INVOICE</h2><p id="pNum"></p><p id="pDates"></p></div>
+      </div>
+      <div class="ip-parties">
+        <div class="ip-party"><h4>From</h4><p id="pFrom"></p></div>
+        <div class="ip-party"><h4>Bill To</h4><p id="pTo"></p></div>
+      </div>
+      <table class="ip-table" aria-label="Invoice line items">
+        <thead><tr><th>#</th><th>Description</th><th>Qty</th><th>Rate</th><th>Amount</th></tr></thead>
+        <tbody id="pItems"></tbody>
+      </table>
+      <div class="ip-totals-wrap">
+        <div class="ip-t"><span>Subtotal</span><span id="pSub"></span></div>
+        <div class="ip-t"><span id="pDLbl">Discount</span><span id="pDisc"></span></div>
+        <div class="ip-t"><span id="pGLbl">GST</span><span id="pGst"></span></div>
+        <div class="ip-t ip-t-grand"><span>TOTAL</span><span id="pTotal"></span></div>
+      </div>
+      <div class="ip-notes-box" id="pNotes"></div>
+      <div class="ip-footer">
+        <div class="ip-badge">Thank You!</div>
+        <p>PHOTOKADAI · Kayathar, Tamil Nadu · PHOTOKADAI21@GMAIL.COM</p>
+        <p style="margin-top:4px">Computer generated invoice · No signature required</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ LIGHTBOX ══ -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo lightbox">
+  <button class="lb-close" onclick="closeLb()" aria-label="Close lightbox">✕</button>
+  <button class="lb-btn lb-prev" onclick="navLb(-1)" aria-label="Previous photo">‹</button>
+  <img class="lb-img" id="lbImg" src="" alt="Gallery photo">
+  <button class="lb-btn lb-next" onclick="navLb(1)" aria-label="Next photo">›</button>
+</div>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="footer-grid">
+    <div class="fg-brand">
+      <a href="#home" class="fn-logo" aria-label="LUMINA Photography Home">
+        <div class="fn-logo-icon"><svg viewBox="0 0 24 24" stroke="var(--ink)" fill="none" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg></div>
+        <span class="fn-logo-text">PHO<span>TO</span>KADAI</span>
+      </a>
+      <p>Professional photography based in Kayathar. Capturing the beauty of every moment with warmth and artistry.</p>
+    </div>
+    <nav class="fg-col" aria-label="Services links">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">Portrait Folio</a></li>
+        <li><a href="#services">Wedding Photography</a></li>
+        <li><a href="#services">Bride To Be</a></li>
+        <li><a href="#services">Baby Shower</a></li>
+        <li><a href="#services">Cinematic Outdoors</a></li>
+        <li><a href="#services">Theme Flex Photography</a></li>
+      </ul>
+    </nav>
+    <nav class="fg-col" aria-label="Site links">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#invoice-sec">Invoice</a></li>
+      </ul>
+    </nav>
+    <div class="fg-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+919539647108">+91 9539647108</a></li>
+        <li><a href="mailto:PHOTOKADAI21@GMAIL.COM">Email Us</a></li>
+        <li><a href="https://wa.me/919539647108" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="#">Kayathar, Tamil Nadu</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-btm">
+    <p>© 2026 PHOTOKADAI. All rights reserved.</p>
+    <div class="socials">
+      <a href="#" class="soc" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z" stroke="currentColor" fill="none" stroke-width="2"/></svg></a>
+      <a href="#" class="soc" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" stroke="currentColor" fill="none" stroke-width="2"/></svg></a>
+      <a href="#" class="soc" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.57 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.47a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z" stroke="currentColor" fill="none" stroke-width="2"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" stroke="currentColor" fill="none" stroke-width="2"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ──────────────────────────────
+   GALLERY
+────────────────────────────── */
+const photos=[
+  {u:"https://images.unsplash.com/photo-1519741497674-611481863552?w=480&auto=format&fit=crop&q=75",c:"wedding",t:"Bridal Portraits",s:"Wedding"},
+  {u:"https://images.unsplash.com/photo-1502767089025-6572583495b9?w=480&auto=format&fit=crop&q=75",c:"portrait",t:"Golden Hour",s:"Portrait"},
+  {u:"https://images.unsplash.com/photo-1493863641943-9b68992a8d07?w=480&auto=format&fit=crop&q=75",c:"nature",t:"Mountain Mist",s:"Nature"},
+  {u:"https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=480&auto=format&fit=crop&q=75",c:"wedding",t:"First Dance",s:"Wedding"},
+  {u:"https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=480&auto=format&fit=crop&q=75",c:"portrait",t:"Studio Session",s:"Portrait"},
+  {u:"https://images.unsplash.com/photo-1523438885200-e635ba2c371e?w=480&auto=format&fit=crop&q=75",c:"event",t:"Gala Evening",s:"Event"},
+  {u:"https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=480&auto=format&fit=crop&q=75",c:"nature",t:"Alpine Sunrise",s:"Nature"},
+  {u:"https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=480&auto=format&fit=crop&q=75",c:"commercial",t:"Product Shoot",s:"Commercial"},
+  {u:"https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=480&auto=format&fit=crop&q=75",c:"portrait",t:"Natural Light",s:"Portrait"},
+  {u:"https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=480&auto=format&fit=crop&q=75",c:"wedding",t:"Reception",s:"Wedding"},
+  {u:"https://images.unsplash.com/photo-1527529482837-4698179dc6ce?w=480&auto=format&fit=crop&q=75",c:"event",t:"Birthday Party",s:"Event"},
+  {u:"https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=480&auto=format&fit=crop&q=75",c:"commercial",t:"Brand Campaign",s:"Commercial"},
+  {u:"https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=480&auto=format&fit=crop&q=75",c:"nature",t:"Golden Fields",s:"Nature"},
+  {u:"https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=480&auto=format&fit=crop&q=75",c:"portrait",t:"Fashion Edit",s:"Portrait"},
+  {u:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=480&auto=format&fit=crop&q=75",c:"commercial",t:"Food Photography",s:"Commercial"},
+  {u:"https://images.unsplash.com/photo-1532712938310-34cb3982ef74?w=480&auto=format&fit=crop&q=75",c:"event",t:"Corporate Event",s:"Event"},
+  {u:"https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=480&auto=format&fit=crop&q=75",c:"wedding",t:"Ceremony",s:"Wedding"},
+  {u:"https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=480&auto=format&fit=crop&q=75",c:"nature",t:"Ocean Sunset",s:"Nature"},
+  {u:"https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=480&auto=format&fit=crop&q=75",c:"portrait",t:"Executive",s:"Portrait"},
+  {u:"https://images.unsplash.com/photo-1556909212-d5b604d0c90d?w=480&auto=format&fit=crop&q=75",c:"commercial",t:"Interior Design",s:"Commercial"},
+  {u:"https://images.unsplash.com/photo-1510076857177-7470076d4098?w=480&auto=format&fit=crop&q=75",c:"nature",t:"Forest Light",s:"Nature"},
+  {u:"https://images.unsplash.com/photo-1554080353-a576cf803bda?w=480&auto=format&fit=crop&q=75",c:"portrait",t:"Outdoor Session",s:"Portrait"},
+  {u:"https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=480&auto=format&fit=crop&q=75",c:"wedding",t:"Wedding Rings",s:"Wedding"},
+  {u:"https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=480&auto=format&fit=crop&q=75",c:"event",t:"Concert Lights",s:"Event"},
+  {u:"https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=480&auto=format&fit=crop&q=75",c:"event",t:"Summit 2025",s:"Event"},
+  {u:"https://images.unsplash.com/photo-1521816173792-54b19ac5f4b7?w=480&auto=format&fit=crop&q=75",c:"nature",t:"Desert Dunes",s:"Nature"},
+  {u:"https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=480&auto=format&fit=crop&q=75",c:"portrait",t:"Professional",s:"Portrait"},
+  {u:"https://images.unsplash.com/photo-1556741533-6e6a62bd8b49?w=480&auto=format&fit=crop&q=75",c:"commercial",t:"Cafe Interior",s:"Commercial"},
+  {u:"https://images.unsplash.com/photo-1491146179969-d674118945ff?w=480&auto=format&fit=crop&q=75",c:"wedding",t:"Couple Portrait",s:"Wedding"},
+  {u:"https://images.unsplash.com/photo-1551836022-deb4988cc6c0?w=480&auto=format&fit=crop&q=75",c:"portrait",t:"Business Portrait",s:"Portrait"},
+  {u:"https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=480&auto=format&fit=crop&q=75",c:"event",t:"Live Performance",s:"Event"},
+  {u:"https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=480&auto=format&fit=crop&q=75",c:"commercial",t:"Food Styling",s:"Commercial"},
+  {u:"https://images.unsplash.com/photo-1518568814500-bf0f8d125f46?w=480&auto=format&fit=crop&q=75",c:"wedding",t:"Wedding Cake",s:"Wedding"},
+  {u:"https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=480&auto=format&fit=crop&q=75",c:"nature",t:"Sunlit Path",s:"Nature"},
+  {u:"https://images.unsplash.com/photo-1618477388954-7852f32655ec?w=480&auto=format&fit=crop&q=75",c:"portrait",t:"Lifestyle Shot",s:"Portrait"},
+  {u:"https://images.unsplash.com/photo-1540575861501-7cf05a4b125a?w=480&auto=format&fit=crop&q=75",c:"event",t:"Awards Night",s:"Event"},
+  {u:"https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=480&auto=format&fit=crop&q=75",c:"commercial",t:"Office Space",s:"Commercial"},
+  {u:"https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=480&auto=format&fit=crop&q=75",c:"portrait",t:"Candid Smile",s:"Portrait"},
+  {u:"https://images.unsplash.com/photo-1464047736614-af63643285bf?w=480&auto=format&fit=crop&q=75",c:"nature",t:"Aerial View",s:"Nature"},
+  {u:"https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=480&auto=format&fit=crop&q=75",c:"wedding",t:"Bridal Details",s:"Wedding"},
+  {u:"https://images.unsplash.com/photo-1471967183320-ee018f6e114a?w=480&auto=format&fit=crop&q=75",c:"event",t:"Festival Crowd",s:"Event"},
+  {u:"https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=480&auto=format&fit=crop&q=75",c:"nature",t:"Forest Stream",s:"Nature"},
+  {u:"https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=480&auto=format&fit=crop&q=75",c:"commercial",t:"Tech Product",s:"Commercial"},
+  {u:"https://images.unsplash.com/photo-1517841905240-472988babdf9?w=480&auto=format&fit=crop&q=75",c:"portrait",t:"Rooftop Session",s:"Portrait"},
+  {u:"https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=480&auto=format&fit=crop&q=75",c:"wedding",t:"Chapel Ceremony",s:"Wedding"},
+  {u:"https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=480&auto=format&fit=crop&q=75",c:"event",t:"Graduation Day",s:"Event"},
+  {u:"https://images.unsplash.com/photo-1499561385668-5ebdb06a79bc?w=480&auto=format&fit=crop&q=75",c:"nature",t:"Lake Reflection",s:"Nature"},
+  {u:"https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?w=480&auto=format&fit=crop&q=75",c:"commercial",t:"Lifestyle Product",s:"Commercial"},
+  {u:"https://images.unsplash.com/photo-1530268729831-4b0b9e170218?w=480&auto=format&fit=crop&q=75",c:"portrait",t:"Children Portrait",s:"Portrait"},
+];
+
+let gFilter='all', gShown=16;
+const getFiltered=()=>gFilter==='all'?photos:photos.filter(p=>p.c===gFilter);
+
+function renderGallery(){
+  const grid=document.getElementById('galGrid');
+  const vis=getFiltered().slice(0,gShown);
+  grid.innerHTML=vis.map(p=>`
+    <div class="g-item" onclick="openLb(${photos.indexOf(p)})" role="button" tabindex="0" aria-label="View ${p.t}">
+      <img src="${p.u}" alt="${p.t} — PHOTOKADAI" loading="lazy">
+      <div class="g-ov" aria-hidden="true"><div><h4>${p.t}</h4><span>${p.s}</span></div></div>
+    </div>`).join('');
+  document.getElementById('loadBtn').style.display=gShown>=getFiltered().length?'none':'inline-flex';
+}
+
+function filterG(cat,btn){
+  gFilter=cat; gShown=16;
+  document.querySelectorAll('.fbtn').forEach(b=>b.classList.remove('on'));
+  btn.classList.add('on');
+  renderGallery();
+}
+function loadMore(){gShown+=12;renderGallery();}
+
+/* ── LIGHTBOX ── */
+let lbI=0;
+function openLb(i){lbI=i;document.getElementById('lbImg').src=photos[i].u;document.getElementById('lb').classList.add('open');document.body.style.overflow='hidden';}
+function closeLb(){document.getElementById('lb').classList.remove('open');document.body.style.overflow='';}
+function navLb(d){lbI=(lbI+d+photos.length)%photos.length;document.getElementById('lbImg').src=photos[lbI].u;}
+
+/* ── NAV ── */
+function toggleMenu(){
+  const h=document.getElementById('ham'),d=document.getElementById('drawer');
+  const open=d.classList.toggle('is-open');
+  h.classList.toggle('is-open',open);
+  h.setAttribute('aria-expanded',open);
+  document.body.style.overflow=open?'hidden':'';
+}
+function closeMenu(){
+  document.getElementById('ham').classList.remove('is-open');
+  document.getElementById('drawer').classList.remove('is-open');
+  document.getElementById('ham').setAttribute('aria-expanded','false');
+  document.body.style.overflow='';
+}
+window.addEventListener('scroll',()=>{
+  document.getElementById('nav').classList.toggle('shadow',window.scrollY>10);
+},{ passive:true });
+
+/* ── CONTACT FORM ── */
+function submitForm(e){
+  e.preventDefault();
+  const ok=document.getElementById('cfOk');
+  ok.classList.add('show');
+  setTimeout(()=>ok.classList.remove('show'),5000);
+  e.target.reset();
+}
+
+/* ── INVOICE ── */
+let items=[];
+
+function openInv(e){
+  e.preventDefault();
+  document.getElementById('invModal').classList.add('open');
+  document.body.style.overflow='hidden';
+  if(!items.length){addItem();addItem();}
+  const t=new Date(),d=new Date();
+  d.setDate(t.getDate()+7);
+  document.getElementById('iDate').value=t.toISOString().split('T')[0];
+  document.getElementById('iDue').value=d.toISOString().split('T')[0];
+}
+function closeInv(){
+  document.getElementById('invModal').classList.remove('open');
+  document.body.style.overflow='';
+}
+
+function addItem(){
+  const id=Date.now();
+  items.push({id,desc:'',qty:1,rate:0});
+  renderItems();
+}
+function delItem(id){items=items.filter(i=>i.id!==id);renderItems();calcTot();}
+
+function renderItems(){
+  document.getElementById('iItems').innerHTML=items.map(it=>`
+    <div class="item-row" id="ir${it.id}">
+      <input type="text" placeholder="e.g. Wedding Photography Package" value="${it.desc}" oninput="upd(${it.id},'desc',this.value)">
+      <input type="number" value="${it.qty}" min="1" oninput="upd(${it.id},'qty',this.value)">
+      <input type="number" value="${it.rate}" min="0" oninput="upd(${it.id},'rate',this.value)">
+      <input type="text" value="₹${(it.qty*it.rate).toLocaleString('en-IN')}" readonly style="background:var(--beige);color:var(--ink3)">
+      <button class="idel" onclick="delItem(${it.id})" aria-label="Remove item">×</button>
+    </div>`).join('');
+  calcTot();
+}
+
+function upd(id,f,v){
+  const it=items.find(i=>i.id===id);if(!it)return;
+  it[f]=(f==='qty'||f==='rate')?parseFloat(v)||0:v;
+  const r=document.getElementById('ir'+id);
+  if(r) r.querySelectorAll('input')[3].value='₹'+(it.qty*it.rate).toLocaleString('en-IN');
+  calcTot();
+}
+
+function calcTot(){
+  const sub=items.reduce((s,i)=>s+(i.qty*i.rate),0);
+  const dp=parseFloat(document.getElementById('iDisc').value)||0;
+  const gp=parseFloat(document.getElementById('iGst').value)||0;
+  const disc=(sub*dp)/100, gst=((sub-disc)*gp)/100, total=sub-disc+gst;
+  const f=n=>'₹'+n.toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
+  document.getElementById('tSub').textContent=f(sub);
+  document.getElementById('tDisc').textContent='-'+f(disc);
+  document.getElementById('tGst').textContent=f(gst);
+  document.getElementById('tTotal').textContent=f(total);
+}
+
+function gv(id){return document.getElementById(id).value;}
+
+function genPrev(){
+  const sub=items.reduce((s,i)=>s+(i.qty*i.rate),0);
+  const dp=parseFloat(gv('iDisc'))||0, gp=parseFloat(gv('iGst'))||0;
+  const disc=(sub*dp)/100, gst=((sub-disc)*gp)/100, total=sub-disc+gst;
+  const f=n=>'₹'+n.toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
+
+  document.getElementById('pNum').textContent=gv('iNum')+(gv('iProj')?' · '+gv('iProj'):'');
+  document.getElementById('pDates').textContent='Date: '+gv('iDate')+' | Due: '+gv('iDue');
+  document.getElementById('pFrom').innerHTML=`<strong>${gv('fName')}</strong><br>${gv('fPhone')}<br>${gv('fEmail')}<br>${gv('fAddr')}`;
+  document.getElementById('pTo').innerHTML=`<strong>${gv('cName')}</strong><br>${gv('cPhone')}<br>${gv('cEmail')}<br>${gv('cAddr')}`;
+  document.getElementById('pItems').innerHTML=items.map((it,i)=>`<tr><td>${i+1}</td><td>${it.desc||'—'}</td><td>${it.qty}</td><td>${f(it.rate)}</td><td>${f(it.qty*it.rate)}</td></tr>`).join('');
+  document.getElementById('pSub').textContent=f(sub);
+  document.getElementById('pDLbl').textContent=`Discount (${dp}%)`;
+  document.getElementById('pDisc').textContent='-'+f(disc);
+  document.getElementById('pGLbl').textContent=`GST (${gp}%)`;
+  document.getElementById('pGst').textContent=f(gst);
+  document.getElementById('pTotal').textContent=f(total);
+  document.getElementById('pNotes').textContent=gv('iNotes')||'Thank you for your business!';
+
+  const prev=document.getElementById('invPrev');
+  prev.classList.add('show');
+  setTimeout(()=>prev.scrollIntoView({behavior:'smooth',block:'start'}),50);
+}
+
+function printInv(){genPrev();setTimeout(()=>window.print(),400);}
+
+/* ── KEYBOARD & OUTSIDE CLICK ── */
+document.getElementById('invModal').addEventListener('click',function(e){if(e.target===this)closeInv();});
+document.getElementById('lb').addEventListener('click',function(e){if(e.target===this)closeLb();});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){closeLb();closeInv();closeMenu();}
+  if(document.getElementById('lb').classList.contains('open')){
+    if(e.key==='ArrowLeft')navLb(-1);
+    if(e.key==='ArrowRight')navLb(1);
+  }
+});
+
+/* ── INIT ── */
+renderGallery();
+</script>
+</body>
+</html>
